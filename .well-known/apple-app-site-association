@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JSGNCYFVJX.ch.sommerhalder.noteink.beta"],
+        "components": [{ "/": "/beta/open/*", "comment": "Links copied in the test app NoteInk Beta" }]
+      },
+      {
+        "appIDs": ["JSGNCYFVJX.ch.sommerhalder.noteink"],
+        "components": [{ "/": "/open/*", "comment": "Links to pages copied in NoteInk" }]
+      }
+    ]
+  }
+}

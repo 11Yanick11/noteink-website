@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Link zu einer Seite – NoteInk</title>
+<!-- With NoteInk installed, Safari's banner opens the app at the linked page. -->
+<script>document.write('<meta name="apple-itunes-app" content="app-id=6832075508, app-argument=' + location.href.replace(/"/g, '') + '">');</script>
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#042C53">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><img src="/img/icon.svg" alt="" width="32" height="32">NoteInk</a>
+</header>
+<main class="hero">
+  <div class="pitch" lang="de" data-lang="de">
+    <h1>Link zu einer Seite</h1>
+    <p class="lead">Dieser Link öffnet eine Seite in NoteInk. Tippe auf dem iPad, auf dem das Notizbuch liegt, in Notizen, Mail oder Kalender auf den Link. Hat dieses iPad NoteInk, öffnet das Banner oben die Seite direkt.</p>
+    <a class="store" href="https://apps.apple.com/app/id6832075508">Im App Store laden</a>
+  </div>
+  <div class="pitch" lang="en" data-lang="en" hidden>
+    <h1>Link to a page</h1>
+    <p class="lead">This link opens a page in NoteInk. Tap it in Notes, Mail or Calendar on the iPad that has the notebook. If this iPad has NoteInk, the banner at the top opens the page directly.</p>
+    <a class="store" href="https://apps.apple.com/app/id6832075508">Download on the App Store</a>
+  </div>
+</main>
+<script>
+  // German for German-speaking browsers, English for everyone else.
+  if (!/^de\b/i.test(navigator.language || '')) {
+    document.documentElement.lang = 'en';
+    document.title = 'Link to a page – NoteInk';
+    document.querySelector('[data-lang="de"]').hidden = true;
+    document.querySelector('[data-lang="en"]').hidden = false;
+  }
+</script>
+</body>
+</html>
