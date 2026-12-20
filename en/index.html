@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NoteInk: Handwritten notes and PDFs on iPad</title>
-<meta name="description" content="Handwritten notes that feel like paper. Free for 5 notebooks, then unlock once – no subscription, ever.">
+<title>NoteInk: Handwritten notes and PDFs on iPad, iPhone and Mac</title>
+<meta name="description" content="Handwritten notes that feel like paper – on iPad, iPhone and Mac. Free for 5 notebooks, then unlock once – no subscription, ever.">
 <link rel="canonical" href="https://noteink.ch/en/">
 <link rel="alternate" hreflang="de" href="https://noteink.ch/">
 <link rel="alternate" hreflang="en" href="https://noteink.ch/en/">
 <link rel="icon" href="/img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#042C53">
-<meta property="og:title" content="NoteInk: Handwritten notes and PDFs on iPad">
-<meta property="og:description" content="Handwritten notes that feel like paper. Free for 5 notebooks, then unlock once – no subscription, ever.">
+<meta property="og:title" content="NoteInk: Handwritten notes and PDFs on iPad, iPhone and Mac">
+<meta property="og:description" content="Handwritten notes that feel like paper – on iPad, iPhone and Mac. Free for 5 notebooks, then unlock once – no subscription, ever.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://noteink.ch/en/">
 <meta property="og:image" content="https://noteink.ch/img/og-en.jpg">
@@ -30,22 +30,52 @@
 <section class="hero">
   <div class="pitch">
     <h1>Better Features, Better Notes</h1>
-    <p class="lead">NoteInk turns your iPad and Apple Pencil into the notebook you always wanted: fast, precise and made for real handwriting.</p>
+    <p class="lead">NoteInk turns your iPad and Apple Pencil into the notebook you always wanted: fast, precise and made for real handwriting. Your notes come with you to iPhone and Mac.</p>
     <a class="store" href="https://apps.apple.com/app/id6832075508">Get it on the App Store</a>
-    <p class="note">Free for 5 notebooks, then unlock once – no subscription, ever.</p>
+    <p class="note">Free for 5 notebooks, then unlock once – one purchase for iPad, iPhone and Mac, no subscription, ever.</p>
   </div>
-  <div class="gallery">
+  <div class="devices" role="group" aria-label="Pictures for" hidden>
+    <button type="button" data-gallery="ipad" aria-pressed="true">iPad</button>
+    <button type="button" data-gallery="iphone" aria-pressed="false">iPhone</button>
+    <button type="button" data-gallery="mac" aria-pressed="false">Mac</button>
+  </div>
+  <div class="gallery ipad" id="ipad">
     <button class="arrow prev" type="button" aria-label="Previous picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <ul class="strip" tabindex="0" aria-label="App pictures">
-    <li><img src="/img/en/1-write.webp" width="1600" height="1200" fetchpriority="high" alt="Write like on paper: 5 pens, pressure and tilt, symbols tidied up"></li>
-    <li><img src="/img/en/2-sketch.webp" width="1600" height="1200" loading="lazy" alt="Sketch with precision: perfect shapes, snapping, dimension lines"></li>
-    <li><img src="/img/en/3-split.webp" width="1600" height="1200" loading="lazy" alt="Tables and split screen: two notebooks side by side, shapes tidied up, squeeze menu"></li>
-    <li><img src="/img/en/4-flap.webp" width="1600" height="1200" loading="lazy" alt="More room, right beside: fold-out pages, double-tap to open, photos and sticky notes"></li>
-    <li><img src="/img/en/5-pdf.webp" width="1600" height="1200" loading="lazy" alt="PDFs, done right: annotate, highlight, search everything"></li>
-    <li><img src="/img/en/6-features.webp" width="1600" height="1200" loading="lazy" alt="Everything you need: NoteInk's features at a glance"></li>
-    <li><img src="/img/en/7-schemes.webp" width="1600" height="1200" loading="lazy" alt="Make it yours: 15 color schemes, accent colors, light and dark"></li>
-    <li><img src="/img/en/8-library.webp" width="1600" height="1200" loading="lazy" alt="Pay once, keep it forever: 5 notebooks free, no subscription, Family Sharing"></li>
-    <li><img src="/img/en/9-sketch.webp" width="1600" height="1200" loading="lazy" alt="Sketch with feeling: pencil, shading, fill tool"></li>
+    <ul class="strip" tabindex="0" aria-label="App pictures iPad">
+    <li><img src="/img/en/ipad-01-write.webp" width="1600" height="1200" fetchpriority="high" alt="Write like on paper: 5 pens, pressure and tilt, symbols tidied up"></li>
+    <li><img src="/img/en/ipad-02-sketch.webp" width="1600" height="1200" loading="lazy" alt="Sketch with precision: perfect shapes, snapping, dimension lines"></li>
+    <li><img src="/img/en/ipad-03-markdown.webp" width="1600" height="1200" loading="lazy" alt="Type in Markdown: formulas, tables and sketches right in the text"></li>
+    <li><img src="/img/en/ipad-04-split.webp" width="1600" height="1200" loading="lazy" alt="Tables and split screen: two notebooks side by side, shapes tidied up, squeeze menu"></li>
+    <li><img src="/img/en/ipad-05-flap.webp" width="1600" height="1200" loading="lazy" alt="More room, right beside: fold-out pages, graphs in 2D and 3D, photos and sticky notes"></li>
+    <li><img src="/img/en/ipad-06-pdf.webp" width="1600" height="1200" loading="lazy" alt="PDFs, done right: annotate, highlight, search everything"></li>
+    <li><img src="/img/en/ipad-07-features.webp" width="1600" height="1200" loading="lazy" alt="Everything you need: NoteInk&#x27;s features at a glance"></li>
+    <li><img src="/img/en/ipad-08-schemes.webp" width="1600" height="1200" loading="lazy" alt="Make it yours: 15 color schemes, accent colors, light and dark"></li>
+    <li><img src="/img/en/ipad-09-library.webp" width="1600" height="1200" loading="lazy" alt="Pay once, keep it forever: 5 notebooks free, no subscription, Family Sharing"></li>
+    <li><img src="/img/en/ipad-10-sketch.webp" width="1600" height="1200" loading="lazy" alt="Sketch with feeling: pencil, shading, fill tool"></li>
+    </ul>
+    <button class="arrow next" type="button" aria-label="Next picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="gallery iphone" id="iphone">
+    <button class="arrow prev" type="button" aria-label="Previous picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <ul class="strip" tabindex="0" aria-label="App pictures iPhone">
+    <li><img src="/img/en/iphone-01-notes.webp" width="760" height="1651" loading="lazy" alt="Your notes, always with you: from iPad to iPhone, read, keep writing"></li>
+    <li><img src="/img/en/iphone-02-pages.webp" width="760" height="1651" loading="lazy" alt="Pages under control: change the order, merge PDFs"></li>
+    <li><img src="/img/en/iphone-03-markdown.webp" width="760" height="1651" loading="lazy" alt="Markdown on the go: formulas, tables, sketches"></li>
+    <li><img src="/img/en/iphone-04-finger.webp" width="760" height="1651" loading="lazy" alt="Draw with your finger: one button, two fingers scroll"></li>
+    <li><img src="/img/en/iphone-05-text-boxes.webp" width="760" height="1651" loading="lazy" alt="Text boxes with formatting: fonts, colors, bold and italic"></li>
+    <li><img src="/img/en/iphone-06-library.webp" width="760" height="1651" loading="lazy" alt="Everything in sync: iCloud sync, folders and tags, search"></li>
+    </ul>
+    <button class="arrow next" type="button" aria-label="Next picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="gallery mac" id="mac">
+    <button class="arrow prev" type="button" aria-label="Previous picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <ul class="strip" tabindex="0" aria-label="App pictures Mac">
+    <li><img src="/img/en/mac-01-notebook.webp" width="1600" height="1000" loading="lazy" alt="Your notes on the Mac: keep working on the big screen, synced via iCloud"></li>
+    <li><img src="/img/en/mac-02-markdown.webp" width="1600" height="1000" loading="lazy" alt="Markdown with the keyboard: formulas, tables, sketches right in the text"></li>
+    <li><img src="/img/en/mac-03-pages.webp" width="1600" height="1000" loading="lazy" alt="Reorder pages with ease: merge PDFs, copy and paste, right click"></li>
+    <li><img src="/img/en/mac-04-split-screen.webp" width="1600" height="1000" loading="lazy" alt="PDF and notes side by side: split screen, highlight PDFs, summarize"></li>
+    <li><img src="/img/en/mac-05-text-boxes.webp" width="1600" height="1000" loading="lazy" alt="Text boxes with formatting: fonts, colors, bold and italic"></li>
+    <li><img src="/img/en/mac-06-library.webp" width="1600" height="1000" loading="lazy" alt="Your library, the same everywhere: folders and tags, favorites, marked pages"></li>
     </ul>
     <button class="arrow next" type="button" aria-label="Next picture" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
@@ -66,15 +96,24 @@
     <h3>Shapes that snap</h3>
     <ul>
       <li>Draw and hold: lines, arrows, circles, rectangles and polygons become perfect shapes</li>
-      <li>Square roots, sum signs, curly brackets, double underlines, dimension lines and sine waves are tidied up automatically</li>
+      <li>Square roots, integrals, sum signs, curly brackets, double underlines, dimension lines and sine waves are tidied up automatically</li>
       <li>Shapes snap to corners and lines; guides help you line things up</li>
       <li>Scribble over something to delete it, circle it to select it</li>
     </ul>
   </section>
   <section>
+    <h3>Type in Markdown</h3>
+    <ul>
+      <li>Markdown documents with formatting you see as you type</li>
+      <li>Formulas (LaTeX), tables and code, with handwritten sketches in between</li>
+      <li>Import and export .md files, export as PDF</li>
+    </ul>
+  </section>
+  <section>
     <h3>Everything on the page</h3>
     <ul>
-      <li>Text boxes, sticky notes, photos, camera and document scans</li>
+      <li>Text boxes with fonts, sizes and colors, sticky notes, photos, GIFs, camera and document scans</li>
+      <li>Graphs in 2D and 3D: type a function, turn it, write on it</li>
       <li>Fold-out pages next to any page for extra space</li>
       <li>Tape to hide answers – tap to reveal, perfect for learning</li>
       <li>Lasso to move, scale, rotate, recolor or copy anything</li>
@@ -91,7 +130,8 @@
   <section>
     <h3>Find it again</h3>
     <ul>
-      <li>Search your own handwriting, text boxes and PDFs – recognized on your iPad</li>
+      <li>Search your own handwriting, text boxes, Markdown and PDFs – recognized on your device</li>
+      <li>Bookmarks for important pages, links from one page to another</li>
       <li>Library with folders, tags, favorites and a trash</li>
       <li>Tabs for open notebooks and a page overview to reorder pages</li>
       <li>Split screen: two notebooks side by side</li>
@@ -107,17 +147,34 @@
   <section>
     <h3>Your notes, your devices</h3>
     <ul>
-      <li>iCloud sync across your iPads</li>
+      <li>iCloud sync across your iPad, iPhone and Mac – your colors and pens too</li>
       <li>Automatic copy of all notebooks to iCloud Drive or a folder of your choice</li>
       <li>No account, no ads, no tracking – your notes stay with you</li>
       <li>Light and dark mode, 15 color schemes and accent colors</li>
+    </ul>
+  </section>
+  <section>
+    <h3>On iPhone</h3>
+    <ul>
+      <li>Your whole library with you: read, search and keep writing</li>
+      <li>One button, and you draw with your finger</li>
+      <li>Reorder pages and merge PDFs</li>
+    </ul>
+  </section>
+  <section>
+    <h3>On the Mac</h3>
+    <ul>
+      <li>The same library, notebooks and pages as on your iPad and iPhone, synced via iCloud</li>
+      <li>Tabs, split screen and a page overview to reorder, copy and paste pages</li>
+      <li>Menu bar, keyboard shortcuts and right click everywhere</li>
+      <li>Zoom with ⌘ and scroll, smooth with mouse wheel and trackpad</li>
     </ul>
   </section>
   </div>
 </div>
 <section class="price">
   <h2>Fair price</h2>
-  <p>NoteInk is free for 5 notebooks, PDFs or documents. Need more? Unlock NoteInk Unlimited once and keep it forever – no subscription. With Family Sharing, your whole family can use it.</p>
+  <p>NoteInk is free for 5 notebooks, PDFs or documents. Need more? Unlock NoteInk Unlimited once and keep it forever – on iPad, iPhone and Mac, no subscription. With Family Sharing, your whole family can use it.</p>
 </section>
 </main>
 <footer class="foot">

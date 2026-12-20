@@ -83,6 +83,33 @@ h1, h2, h3 { color: var(--heading); line-height: 1.15; letter-spacing: -0.01em; 
 .store.soon { background: none; box-shadow: inset 0 0 0 1px var(--on-ink-soft); color: var(--on-ink); }
 .note { margin: 16px 0 0; color: var(--on-ink-soft); font-size: 15px; }
 
+/* Switch between the pictures of the devices; without the script all three strips are shown */
+.devices {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  width: max-content;
+  margin: 0 auto 28px;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .1);
+}
+.devices[hidden], .gallery[hidden] { display: none; }
+.devices button {
+  min-height: 44px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 9px;
+  background: none;
+  color: var(--on-ink-soft);
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+.devices button:hover { color: var(--on-ink); }
+.devices button[aria-pressed="true"] { background: var(--on-ink); color: var(--ink); font-weight: 600; }
+.devices button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
 .gallery { position: relative; }
 .strip {
   display: flex;
@@ -96,6 +123,9 @@ h1, h2, h3 { color: var(--heading); line-height: 1.15; letter-spacing: -0.01em; 
 }
 .strip::-webkit-scrollbar { display: none; }
 .strip li { flex: 0 0 min(88vw, 980px); scroll-snap-align: center; }
+/* iPhone pictures are tall: several fit side by side */
+.iphone .strip li { flex-basis: min(70vw, 340px); }
+.iphone .strip { padding: 0 calc(50vw - min(35vw, 170px)); }
 .strip img { display: block; width: 100%; height: auto; }
 .arrow {
   position: absolute;
